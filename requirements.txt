@@ -1,8 +1,0 @@
-gensim>=4.4,<5
-ipykernel
-nbconvert
-nltk
-numpy
-pandas
-scikit-learn
-scipy
